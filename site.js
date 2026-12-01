@@ -1,6 +1,6 @@
 (function () {
   var KEY = "yearpage-site-lang";
-  var APP_STORE = "https://apps.apple.com/app/id6831899448";
+  var APP_STORE = "https://apps.apple.com/cn/app/yearpage/id6831899448";
 
   var COPY = {
     zh: {
